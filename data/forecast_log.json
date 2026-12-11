@@ -448,5 +448,175 @@
    "yellow_any": 0.977,
    "red_any": 0.177
   }
+ },
+ "2026-12-12|Fulham|Brentford": {
+  "home": "Fulham",
+  "away": "Brentford",
+  "date": "2026-12-12",
+  "kickoff_utc": "2026-12-12 15:00 UTC",
+  "forecast_at": "2026-12-11 18:42 UTC",
+  "model_version": "v2-baseline",
+  "model_train_matches": 140,
+  "data_through": "2026-12-06",
+  "probs": {
+   "goal_any": 0.936,
+   "btts": 0.514,
+   "over25": 0.486,
+   "yellow_any": 0.979,
+   "red_any": 0.179
+  }
+ },
+ "2026-12-12|Ipswich|Newcastle": {
+  "home": "Ipswich",
+  "away": "Newcastle",
+  "date": "2026-12-12",
+  "kickoff_utc": "2026-12-12 15:00 UTC",
+  "forecast_at": "2026-12-11 18:42 UTC",
+  "model_version": "v2-baseline",
+  "model_train_matches": 140,
+  "data_through": "2026-12-06",
+  "probs": {
+   "goal_any": 0.936,
+   "btts": 0.514,
+   "over25": 0.486,
+   "yellow_any": 0.979,
+   "red_any": 0.179
+  }
+ },
+ "2026-12-12|Liverpool|Leeds": {
+  "home": "Liverpool",
+  "away": "Leeds",
+  "date": "2026-12-12",
+  "kickoff_utc": "2026-12-12 15:00 UTC",
+  "forecast_at": "2026-12-11 18:42 UTC",
+  "model_version": "v2-baseline",
+  "model_train_matches": 140,
+  "data_through": "2026-12-06",
+  "probs": {
+   "goal_any": 0.936,
+   "btts": 0.514,
+   "over25": 0.486,
+   "yellow_any": 0.979,
+   "red_any": 0.179
+  }
+ },
+ "2026-12-12|Man City|Chelsea": {
+  "home": "Man City",
+  "away": "Chelsea",
+  "date": "2026-12-12",
+  "kickoff_utc": "2026-12-12 17:30 UTC",
+  "forecast_at": "2026-12-11 18:42 UTC",
+  "model_version": "v2-baseline",
+  "model_train_matches": 140,
+  "data_through": "2026-12-06",
+  "probs": {
+   "goal_any": 0.936,
+   "btts": 0.514,
+   "over25": 0.486,
+   "yellow_any": 0.979,
+   "red_any": 0.179
+  }
+ },
+ "2026-12-13|Arsenal|Bournemouth": {
+  "home": "Arsenal",
+  "away": "Bournemouth",
+  "date": "2026-12-13",
+  "kickoff_utc": "2026-12-13 14:00 UTC",
+  "forecast_at": "2026-12-11 18:42 UTC",
+  "model_version": "v2-baseline",
+  "model_train_matches": 140,
+  "data_through": "2026-12-06",
+  "probs": {
+   "goal_any": 0.936,
+   "btts": 0.514,
+   "over25": 0.486,
+   "yellow_any": 0.979,
+   "red_any": 0.179
+  }
+ },
+ "2026-12-13|Brighton|Everton": {
+  "home": "Brighton",
+  "away": "Everton",
+  "date": "2026-12-13",
+  "kickoff_utc": "2026-12-13 14:00 UTC",
+  "forecast_at": "2026-12-11 18:42 UTC",
+  "model_version": "v2-baseline",
+  "model_train_matches": 140,
+  "data_through": "2026-12-06",
+  "probs": {
+   "goal_any": 0.936,
+   "btts": 0.514,
+   "over25": 0.486,
+   "yellow_any": 0.979,
+   "red_any": 0.179
+  }
+ },
+ "2026-12-13|Sunderland|Nott'm Forest": {
+  "home": "Sunderland",
+  "away": "Nott'm Forest",
+  "date": "2026-12-13",
+  "kickoff_utc": "2026-12-13 14:00 UTC",
+  "forecast_at": "2026-12-11 18:42 UTC",
+  "model_version": "v2-baseline",
+  "model_train_matches": 140,
+  "data_through": "2026-12-06",
+  "probs": {
+   "goal_any": 0.936,
+   "btts": 0.514,
+   "over25": 0.486,
+   "yellow_any": 0.979,
+   "red_any": 0.179
+  }
+ },
+ "2026-12-13|Coventry|Aston Villa": {
+  "home": "Coventry",
+  "away": "Aston Villa",
+  "date": "2026-12-13",
+  "kickoff_utc": "2026-12-13 16:30 UTC",
+  "forecast_at": "2026-12-11 18:42 UTC",
+  "model_version": "v2-baseline",
+  "model_train_matches": 140,
+  "data_through": "2026-12-06",
+  "probs": {
+   "goal_any": 0.936,
+   "btts": 0.514,
+   "over25": 0.486,
+   "yellow_any": 0.979,
+   "red_any": 0.179
+  }
+ },
+ "2026-12-13|Crystal Palace|Man United": {
+  "home": "Crystal Palace",
+  "away": "Man United",
+  "date": "2026-12-13",
+  "kickoff_utc": "2026-12-13 19:00 UTC",
+  "forecast_at": "2026-12-11 18:42 UTC",
+  "model_version": "v2-baseline",
+  "model_train_matches": 140,
+  "data_through": "2026-12-06",
+  "probs": {
+   "goal_any": 0.936,
+   "btts": 0.514,
+   "over25": 0.486,
+   "yellow_any": 0.979,
+   "red_any": 0.179
+  }
+ },
+ "2026-12-14|Hull|Tottenham": {
+  "home": "Hull",
+  "away": "Tottenham",
+  "date": "2026-12-14",
+  "kickoff_utc": "2026-12-14 20:00 UTC",
+  "forecast_at": "2026-12-11 18:42 UTC",
+  "model_version": "v2-baseline",
+  "model_train_matches": 140,
+  "data_through": "2026-12-06",
+  "probs": {
+   "goal_any": 0.936,
+   "btts": 0.514,
+   "over25": 0.486,
+   "yellow_any": 0.979,
+   "red_any": 0.179
+  }
  }
 }
