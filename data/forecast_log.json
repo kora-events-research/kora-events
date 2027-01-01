@@ -1128,5 +1128,158 @@
    "yellow_any": 0.982,
    "red_any": 0.165
   }
+ },
+ "2027-01-02|Brighton|Man United": {
+  "home": "Brighton",
+  "away": "Man United",
+  "date": "2027-01-02",
+  "kickoff_utc": "2027-01-02 12:30 UTC",
+  "forecast_at": "2027-01-01 22:50 UTC",
+  "model_version": "v2-baseline",
+  "model_train_matches": 180,
+  "data_through": "2026-12-30",
+  "probs": {
+   "goal_any": 0.933,
+   "btts": 0.517,
+   "over25": 0.511,
+   "yellow_any": 0.983,
+   "red_any": 0.172
+  }
+ },
+ "2027-01-02|Arsenal|Ipswich": {
+  "home": "Arsenal",
+  "away": "Ipswich",
+  "date": "2027-01-02",
+  "kickoff_utc": "2027-01-02 15:00 UTC",
+  "forecast_at": "2027-01-01 22:50 UTC",
+  "model_version": "v2-baseline",
+  "model_train_matches": 180,
+  "data_through": "2026-12-30",
+  "probs": {
+   "goal_any": 0.933,
+   "btts": 0.517,
+   "over25": 0.511,
+   "yellow_any": 0.983,
+   "red_any": 0.172
+  }
+ },
+ "2027-01-02|Brentford|Crystal Palace": {
+  "home": "Brentford",
+  "away": "Crystal Palace",
+  "date": "2027-01-02",
+  "kickoff_utc": "2027-01-02 15:00 UTC",
+  "forecast_at": "2027-01-01 22:50 UTC",
+  "model_version": "v2-baseline",
+  "model_train_matches": 180,
+  "data_through": "2026-12-30",
+  "probs": {
+   "goal_any": 0.933,
+   "btts": 0.517,
+   "over25": 0.511,
+   "yellow_any": 0.983,
+   "red_any": 0.172
+  }
+ },
+ "2027-01-02|Liverpool|Coventry": {
+  "home": "Liverpool",
+  "away": "Coventry",
+  "date": "2027-01-02",
+  "kickoff_utc": "2027-01-02 15:00 UTC",
+  "forecast_at": "2027-01-01 22:50 UTC",
+  "model_version": "v2-baseline",
+  "model_train_matches": 180,
+  "data_through": "2026-12-30",
+  "probs": {
+   "goal_any": 0.933,
+   "btts": 0.517,
+   "over25": 0.511,
+   "yellow_any": 0.983,
+   "red_any": 0.172
+  }
+ },
+ "2027-01-02|Nott'm Forest|Fulham": {
+  "home": "Nott'm Forest",
+  "away": "Fulham",
+  "date": "2027-01-02",
+  "kickoff_utc": "2027-01-02 15:00 UTC",
+  "forecast_at": "2027-01-01 22:50 UTC",
+  "model_version": "v2-baseline",
+  "model_train_matches": 180,
+  "data_through": "2026-12-30",
+  "probs": {
+   "goal_any": 0.933,
+   "btts": 0.517,
+   "over25": 0.511,
+   "yellow_any": 0.983,
+   "red_any": 0.172
+  }
+ },
+ "2027-01-02|Sunderland|Hull": {
+  "home": "Sunderland",
+  "away": "Hull",
+  "date": "2027-01-02",
+  "kickoff_utc": "2027-01-02 15:00 UTC",
+  "forecast_at": "2027-01-01 22:50 UTC",
+  "model_version": "v2-baseline",
+  "model_train_matches": 180,
+  "data_through": "2026-12-30",
+  "probs": {
+   "goal_any": 0.933,
+   "btts": 0.517,
+   "over25": 0.511,
+   "yellow_any": 0.983,
+   "red_any": 0.172
+  }
+ },
+ "2027-01-02|Bournemouth|Aston Villa": {
+  "home": "Bournemouth",
+  "away": "Aston Villa",
+  "date": "2027-01-02",
+  "kickoff_utc": "2027-01-02 17:30 UTC",
+  "forecast_at": "2027-01-01 22:50 UTC",
+  "model_version": "v2-baseline",
+  "model_train_matches": 180,
+  "data_through": "2026-12-30",
+  "probs": {
+   "goal_any": 0.933,
+   "btts": 0.517,
+   "over25": 0.511,
+   "yellow_any": 0.983,
+   "red_any": 0.172
+  }
+ },
+ "2027-01-03|Chelsea|Newcastle": {
+  "home": "Chelsea",
+  "away": "Newcastle",
+  "date": "2027-01-03",
+  "kickoff_utc": "2027-01-03 14:00 UTC",
+  "forecast_at": "2027-01-01 22:50 UTC",
+  "model_version": "v2-baseline",
+  "model_train_matches": 180,
+  "data_through": "2026-12-30",
+  "probs": {
+   "goal_any": 0.933,
+   "btts": 0.517,
+   "over25": 0.511,
+   "yellow_any": 0.983,
+   "red_any": 0.172
+  }
+ },
+ "2027-01-03|Man City|Tottenham": {
+  "home": "Man City",
+  "away": "Tottenham",
+  "date": "2027-01-03",
+  "kickoff_utc": "2027-01-03 16:30 UTC",
+  "forecast_at": "2027-01-01 22:50 UTC",
+  "model_version": "v2-baseline",
+  "model_train_matches": 180,
+  "data_through": "2026-12-30",
+  "probs": {
+   "goal_any": 0.933,
+   "btts": 0.517,
+   "over25": 0.511,
+   "yellow_any": 0.983,
+   "red_any": 0.172
+  }
  }
 }
